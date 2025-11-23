@@ -1,0 +1,21 @@
+{
+  "name": "node-api-master",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "lint": "eslint . --ext .js",
+    "lint:security": "eslint . --ext .js --plugin security",
+    "test": "mocha",
+    "audit": "npm audit --audit-level=high",
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "eslint-plugin-security": "^1.7.1",
+    "mocha": "^10.0.0"
+  }
+}
